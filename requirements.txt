@@ -5,4 +5,4 @@ numpy
 pillow
 scikit-learn
 gradio
-pytest
+pytest!=9.2.0

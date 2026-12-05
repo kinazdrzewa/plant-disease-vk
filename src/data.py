@@ -41,6 +41,6 @@ class Leaves(Dataset):
         return NORMALIZE(img), label
 
 
-def loader(samples, batch_size, train=False, corruption=None, workers=2):
+def loader(samples, batch_size, train=False, corruption=None, workers=0):
     return DataLoader(Leaves(samples, train, corruption), batch_size=batch_size,
                       shuffle=train, num_workers=workers)
