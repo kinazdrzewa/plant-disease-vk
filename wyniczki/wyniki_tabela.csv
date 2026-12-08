@@ -1,0 +1,31 @@
+﻿model;tryb;zdjec_na_klase;accuracy;macro_f1;pokrycie_progu;trafnosc_przyjetych
+dinov2_small;linear;wszystkie;0.3178;0.2702;0.072;0.7059
+dinov2_small;linear;1;0.1356;0.1289;;
+dinov2_small;linear;5;0.1653;0.1576;0.0;
+dinov2_small;linear;10;0.2076;0.1847;0.0;
+dinov2_small;lora;1;0.161;0.1353;;
+dinov2_small;lora;5;0.161;0.1431;0.0;
+dinov2_small;lora;10;0.1992;0.19;0.0042;1.0
+dinov2_small;bez douczania;;0.1398;0.0993;;
+efficientnet_b0;full;wszystkie;0.4873;0.4721;0.1441;0.8235
+efficientnet_b0;full;1;0.3178;0.2971;0.0212;1.0
+efficientnet_b0;full;5;0.3347;0.318;0.0169;0.75
+efficientnet_b0;full;10;0.3475;0.3359;0.0169;0.75
+efficientnet_b0;linear;wszystkie;0.4831;0.4779;0.2415;0.8596
+efficientnet_b0;linear;1;0.2797;0.2581;0.0254;0.6667
+efficientnet_b0;linear;5;0.3305;0.3188;0.0127;1.0
+efficientnet_b0;linear;10;0.3517;0.3406;0.0212;1.0
+efficientnet_b0;bez douczania;;0.25;0.208;0.0085;1.0
+swin_tiny;full;wszystkie;0.6992;0.6942;0.4788;0.8761
+swin_tiny;full;1;0.3432;0.315;;
+swin_tiny;full;5;0.3856;0.3827;0.0127;0.3333
+swin_tiny;full;10;0.4025;0.3871;0.0424;0.9
+swin_tiny;linear;wszystkie;0.6059;0.6043;0.3729;0.8409
+swin_tiny;linear;1;0.3814;0.352;0.0297;0.5714
+swin_tiny;linear;5;0.4153;0.4027;0.072;0.8235
+swin_tiny;linear;10;0.4619;0.4383;0.1568;0.8649
+swin_tiny;lora;wszystkie;0.678;0.6735;0.4576;0.8796
+swin_tiny;lora;1;0.3559;0.3284;;
+swin_tiny;lora;5;0.4237;0.4052;0.0042;1.0
+swin_tiny;lora;10;0.4449;0.4341;0.0805;0.8947
+swin_tiny;bez douczania;;0.3347;0.2932;0.0381;0.7778
